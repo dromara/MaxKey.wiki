@@ -54,7 +54,7 @@ limitations under the License.
 
 <font color="red"> 以下声明不可忽略 </font>
 
-<p><img src="/static/images/maxkey_login_licenses.png?202011200913" alt="" /></p>
+<p><img src="https://maxkeytop.gitee.io/static/images/maxkey_login_licenses.png?202011200913" alt="" /></p>
 
 <h3><a name="Illegal "></a>违反 Apache 2.0新闻</h3>
 
