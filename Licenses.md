@@ -62,4 +62,3 @@ limitations under the License.
 
 <p><a href="https://www.oschina.net/news/100440/what-is-a-repo-license">开源作者痛斥京东重量级项目抄袭-2018年09月30日</a></p>
 
-			</div>
