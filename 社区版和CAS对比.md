@@ -1,4 +1,3 @@
-
 <table border="0" class="table table-striped table-bordered ">
 	<thead>
 		<th>模块</th><th>功能</th><th>社区版(CE)</th><th>Apereo CAS</th>
