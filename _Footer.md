@@ -1,4 +1,4 @@
-	<footer id="footer">
+<footer id="footer">
 		<div class="container">
 			<div class="copyright">
 				Copyright &copy; 2020 <a class="external" href="https://www.maxkey.top/">maxkey.top</a>. All Rights Reserved.
