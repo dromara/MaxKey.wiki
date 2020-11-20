@@ -208,10 +208,6 @@
 			<td></td>
 		</tr>
 		<tr>
-			<td colspan="4"></td>
-			
-		</tr>
-		<tr>
 			<td>管理服务</td>
 			<td>用户管理</td>
 			<td><div class="icon"><i class="fa fa-check-square" style="color:#009999;"></i></div></td>
@@ -235,7 +231,6 @@
 			<td><div class="icon"><i class="fa fa-check-square" style="color:#009999;"></i></div></td>
 			<td></td>
 		</tr>
-		
 		<tr>
 			<td>管理服务</td>
 			<td>组管理</td>
@@ -313,10 +308,6 @@
 			<td>统计报表</td>
 			<td><div class="icon"><i class="fa fa-check-square" style="color:#009999;"></i></div></td>
 			<td></td>
-		</tr>
-		
-		<tr>
-			<td colspan="4"></td>
 		</tr>
 		<tr>
 			<td>生命周期管理服务</td>
