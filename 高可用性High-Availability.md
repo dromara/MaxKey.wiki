@@ -2,7 +2,7 @@
 
 架构Architecture
 
-<img src="{{ "/static/images/maxkey_ha.png" | prepend: site.baseurl }}?{{ site.time | date: "%Y%m%d%H%M" }}"  alt=""/>
+<img src="https://maxkeytop.gitee.io/static/images/maxkey_ha.png?202011200913"  alt=""/>
 
 
 
