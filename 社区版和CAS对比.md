@@ -1,22 +1,4 @@
-<head>
-	<meta content="width=device-width, initial-scale=1.0" name="viewport">
-	<meta content="" name="MaxKey v2.0.0">
-	<meta charset="utf-8" />
-	<meta name="generator" content="MaxKey v2.0.0" />
-	<title id="maxkey_title" name="description">MaxKey-业界领先的企业级IAM身份管理和认证产品</title>
 
-	<link rel="shortcut icon" type="image/x-icon" href="https://maxkeytop.gitee.io/static/images/favicon.ico?202011200913" title="MaxKey">
-
-	<link rel="stylesheet" href="https://maxkeytop.gitee.io/static/css/style.css?202011200913">
-	<link rel="stylesheet" href="https://maxkeytop.gitee.io/static/css/owl.carousel.min.css?202011200913">
-
-	<link rel="stylesheet" href="https://maxkeytop.gitee.io/static/js/bootstrap-4.5.0/css/bootstrap.min.css?202011200913">
-	<link rel="stylesheet" href="https://maxkeytop.gitee.io/static/js/font-awesome-4.7.0/css/font-awesome.min.css?202011200913">
-
-	<!-- syntax highlighting CSS -->
-	<link rel="stylesheet" href="https://maxkeytop.gitee.io/static/css/syntax.css?202011200913">
-	<link rel="stylesheet" href="https://maxkeytop.gitee.io/static/js/highlight-10.1.2/styles/github.css?202011200913">
-</head>
 <table border="0" class="table table-striped table-bordered ">
 	<thead>
 		<th>模块</th><th>功能</th><th>社区版(CE)</th><th>Apereo CAS</th>
